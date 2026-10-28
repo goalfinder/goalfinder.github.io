@@ -21,6 +21,7 @@ RUN bundle exec jekyll build --baseurl "$JEKYLL_BASEURL"
 # CRS rules, all wired up by its entrypoint (envsubst templates + crs setup).
 FROM owasp/modsecurity-crs:4.30.0-nginx-alpine-202610051210
 
+USER root
 RUN apk upgrade --no-cache
 
 # Start in detection-only mode to rule out false positives first.
