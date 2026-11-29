@@ -46,9 +46,6 @@ exclude:
     - Gemfile
     - Gemfile.lock
     - vendor
-    - Dockerfile
-    - nginx.conf
-    - .dockerignore
 
 # Collections (if needed in future)
 collections_dir: .
